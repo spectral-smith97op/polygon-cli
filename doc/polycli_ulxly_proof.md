@@ -97,9 +97,9 @@ TODO
 ## Flags
 
 ```bash
-      --deposit-count uint   The deposit number to generate a proof for
-      --file-name string     An ndjson file with deposit data
-  -h, --help                 help for proof
+      --deposit-count uint32   The deposit number to generate a proof for
+      --file-name string       An ndjson file with events data
+  -h, --help                   help for proof
 ```
 
 The command also inherits flags from parent commands.
